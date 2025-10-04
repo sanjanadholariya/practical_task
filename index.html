@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" type="text/css" href="./style.css">
+</head>
+
+<body>
+    <div class="card">
+
+        <h1>Number Guessing Game</h1>
+        <p>Guess a number between 1 and 100:</p>
+        <div id="showNumber" ></div>
+        <input type="number" id="guessInput" required placeholder="Enter your guess...">
+
+        <button id="guessButton" onclick="guessNumber()">Guess</button>
+        <p id="result"></p>
+        <p id="score"></p>
+        <p id="totalGuesses"></p>
+        <button id="tryAgainButton" onclick="tryAgain()" style="display: none;">Try Again</button>
+        <button id="resetButton" onclick="resetGame()"  >Reset</button>
+        <button id="previousList" onclick="previousList()">Previous List</button>
+
+        
+        <table id="guessList" border="1">
+            
+        </table>
+   
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
